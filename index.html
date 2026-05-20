@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Government Appointment Booking System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="card">
+      <h1>Government Appointment Booking System</h1>
+      <h2>Login</h2>
+
+      <input type="text" id="nationalId" placeholder="National ID">
+      <input type="password" id="password" placeholder="Password">
+
+      <button onclick="login()">Login</button>
+    </div>
+
+    <div class="card hidden" id="dashboard">
+      <h2>Welcome to GABS</h2>
+
+      <label>Select Government Agency</label>
+      <select id="agency">
+        <option>Ministry of Interior</option>
+        <option>Ministry of Health</option>
+        <option>Traffic Department</option>
+        <option>Municipality Services</option>
+      </select>
+
+      <label>Select Date</label>
+      <input type="date" id="date">
+
+      <label>Select Time</label>
+      <input type="time" id="time">
+
+      <button onclick="bookAppointment()">Book Appointment</button>
+    </div>
+
+    <div class="card hidden" id="confirmation">
+      <h2>Appointment Confirmed</h2>
+
+      <p id="details"></p>
+
+      <div class="success">
+        Your appointment has been booked successfully.
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
